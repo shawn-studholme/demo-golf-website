@@ -16,6 +16,19 @@ These rules apply to every session in this repo.
 ## Deployment
 - Never deploy or ask for Cloudflare credentials.
 
+## Cloud environment
+- Don't propose a change to the cloud environment until the owner has seen the
+  final settings in chat.
+
+## Security decision log
+- Update `SECURITY-DECISIONS.md` in the same pull request whenever a security
+  control, dependency risk, permission, or accepted risk changes.
+- Add new entries. Never delete old ones; mark them "Superseded" or "Closed".
+- The owner approves risk acceptance. Mark new risks "Proposed" until then.
+- The file is public. Never include secrets, personal details, the real
+  tournament's name, or ways to bypass a control. Never claim a control or
+  evidence that doesn't exist.
+
 ## Tests
 - Never weaken, skip, or delete a test to make it pass.
 
