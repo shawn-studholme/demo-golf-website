@@ -21,6 +21,9 @@ These rules apply to every session in this repo.
 
 ## Dependencies
 - Keep dependencies minimal and pinned to exact versions, and explain each one.
+- Playwright (opens the site in real browsers to test it) is pinned to exactly
+  `1.63.0`. The site build must use this version. The cloud environment's setup
+  script installs the matching browsers, so change both together.
 
 ## When blocked
 - If something is blocked, don't work around it. Log it and continue with
