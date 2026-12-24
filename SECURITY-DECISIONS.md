@@ -43,7 +43,7 @@ Status values: **Proposed** (awaiting owner approval), **Accepted**, **Supersede
 | ID | Action | When | Status | Evidence |
 |---|---|---|---|---|
 | R-06.1 | Set `"telemetry": false` in `.impeccable/config.json` and confirm Impeccable honors it | Before the build | Done 2026-12-24 | Verified against a local test server (plugin 4.13.20, engine 0.1.55). With telemetry off, the design-choice report was not sent; with it on, it was sent. **Limitation:** the setting does not stop a separate request for design ideas, which carries a random key, the request type, and a counter. No project content was seen in it. That service is not on this environment's allowed-domain list |
-| R-06.2 | Remove mattpocock-skills, then review R-06 | After the interview | Open | None yet |
+| R-06.2 | Remove mattpocock-skills, then review R-06 | After the initial review period | Open | None yet |
 | R-06.3 | Remove Impeccable, then review R-06 | After the build | Open | None yet |
 
 ## 4. Planned controls
