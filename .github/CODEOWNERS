@@ -1,0 +1,6 @@
+# Default owner: everything in this repo
+*            @shawn-studholme
+
+# Repo configuration and (later) CI/CD workflows.
+# Same owner for now; a security reviewer when the team grows.
+/.github/    @shawn-studholme
