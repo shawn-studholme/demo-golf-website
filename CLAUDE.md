@@ -3,7 +3,7 @@
 These rules apply to every session in this repo.
 
 ## Communication
-- The owner is not an engineer. Explain things in plain English.
+- Explain things in plain English.
 
 ## Data
 - Fictional data only. Never add real names, scores, bios, photos, emails,
