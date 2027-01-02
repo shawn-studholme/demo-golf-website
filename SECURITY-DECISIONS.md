@@ -21,6 +21,7 @@ This is a living log of security controls, decisions, and accepted risks for a d
 | C-07 | Dependabot alerts | Known vulnerabilities in dependencies | GitHub repository security settings | Verified 2026-12-24: alerts feed accessible, 0 open alerts. The project has no dependencies yet |
 | C-08 | Secret scanning | Secrets exposed in the repository | GitHub repository security settings | Verified 2026-12-24: status enabled. Alert contents were not accessible to the assistant |
 | C-09 | Secret scanning push protection | Secrets reaching the public repository | GitHub repository security settings | Verified 2026-12-24: push protection is on, but its blocking has not been tested |
+| C-10 | Required status check `required-files` must pass before merge to `main` | Missing governance files (SECURITY.md, CODEOWNERS, PR template, Dependabot config) | Workflow `baseline-check.yml` + ruleset "branch protection baseline" | Verified 2026-12-29: PR #3 deleted SECURITY.md, the check failed, merge was blocked, PR closed unmerged |
 
 ## 3. Decisions and accepted risks
 
